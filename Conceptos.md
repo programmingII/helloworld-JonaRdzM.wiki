@@ -14,9 +14,14 @@ _**Encapsulamiento:**_ Se encarga de mantener ocultos los procesos internos que 
 
 _**.nextLong();.**_  : Significa que el siguiente dato que introduzcamos sera del tipo Long
 
-_**public static void main(String[] args);**_  : _public_ es el modificador de acceso del meto. Pueden ser public, private o protected.
+_**public static void main(String[] args);**_  :
+
+ _public_ es el modificador de acceso del meto. Pueden ser public, private o protected.
+
 _Static:_ Indica que no es necesario crear una instancia de la clase para acceder al metodo. Corresponde a la clase en general, mas no a una instancia.
+
 _void:_ Indica el tipo de objeto que regresa la función. En este caso la función no regresa ningún valor, por eso es void. Si una funcion regresara un texto seria un String, si regresara un numero entero seria int,etc.
+
 _**main(String[] args);**_ : Nombre del método principal para ejecutar en consola con el JVM. Entre los paréntesis esta el parametro que recibe, en este caso un array(arreglo) que contiene strings; este array dentro del método se le identificara con el nombre args.
 
 _**Funciones miembro:**_ Las funciones miembro en java solo se definen y se declaran.
